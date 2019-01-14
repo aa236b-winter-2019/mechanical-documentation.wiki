@@ -1,8 +1,8 @@
 Requirements
 1. The structure shall conform to the mechanical specifications for a 1U CubeSat as defined in the CubeSat Design Specification rev. 13.
- *Measure every side of the cubesat
+  * Measure every side of the cubesat
 2. The structure shall include two rail-mounted deployment switches in addition to the foot-mounted switch specified in the CDS.
- *Test 
+  * Test (Alex can you say more about this?)
 3. The interior of the structure shall include four threaded rods whose dimensions conform to the PC/104 Specification v2.6 for mounting internal electronics.
 4. The exterior of the structure shall accommodate the mounting of solar panels and associated electrical wiring.
 5. The exterior of the structure shall accommodate the mounting of antennas and associated tie-downs and burn wires.
