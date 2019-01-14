@@ -7,7 +7,7 @@
 
 # Major Risks and Blocking Items:
 * Waiting for the requirements and specifications of other groups before finalizing and machining our structure
-* Waiting for the specific sheet metal to arrive
+* Waiting for the specific sheet metal and raw stock to arrive
 * Sending in the milled metal to be anodized (If not previously anodized)
 * Getting anodized brackets to work with our design, if we don't use anodized rods
 
