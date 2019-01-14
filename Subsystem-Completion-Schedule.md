@@ -1,7 +1,9 @@
 # Schedule:
-
-
-
+* Week 2: Collaboration with other teams to check compatibility
+* Week 3: Draw up CAD model
+* Weeks 4-6: Machine each part
+* Weeks 7-9: Testing, problem solving, and final touches
+* Week 10: Presentation and final product
 
 # Major Risks and Blocking Items:
 * Waiting for the requirements and specifications of other groups before finalizing and machining our structure
