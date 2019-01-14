@@ -9,3 +9,8 @@
 * Waiting for the requirements and specifications of other groups before finalizing and machining our structure
 * Waiting for the specific sheet metal to arrive
 * Sending in the milled metal to be anodized (If not previously anodized)
+* Getting anodized brackets to work with our design, if we don't use anodized rods
+
+# Resources:
+* Product Realization Lab for machining
+* Sheet metal, fasteners, etc.
