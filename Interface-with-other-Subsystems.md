@@ -13,7 +13,7 @@
 * Need dimensions of components
 * Locations for access to ports while installed
 
-# ACDS
+# ADCS
 * Must supply moments of inertia and CM
 * Interface with fasteners for active/passive control systems i.e. Gravity gradient boom
 * Interface with fasteners for any sensors i.e. sun sensors
