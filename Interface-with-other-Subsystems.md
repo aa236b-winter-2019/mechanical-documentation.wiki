@@ -11,6 +11,7 @@
 * Interface with fasteners for Antennas and tie downs
 * Interface with wiring from antennas and burn wires
 * Need dimensions of components
+* Locations for access to ports while installed
 
 # ACDS
 * Must supply moments of inertia and CM
