@@ -4,6 +4,7 @@
 1 x rail switch  
 2 x Separation Springs (Cal Poly)  
 * Contact cubesat@gmail.com to buy  
+
 1 x RBF Pin  
 2 x 6061 Aluminum, 7/8", 8"x8" (9146K576)  
 X x Metric Fasteners  
