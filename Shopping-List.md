@@ -8,8 +8,8 @@
 1 x rail switch  
 * https://www.pololu.com/product/1404
 
-2 x Separation Springs (Cal Poly)  
-* Contact cubesat@gmail.com to buy separation springs  
+2 x Separation Springs (84985A12)  
+* https://www.mcmaster.com/spring-loaded-pins   
 
 1 x RBF Pin  
 * https://www.pumpkinspace.com
@@ -21,4 +21,4 @@ X x Metric Fasteners
 4 x SS threaded rods (90024A040)
 * https://www.mcmaster.com/catalog/125/3278
 
-X x 
+
