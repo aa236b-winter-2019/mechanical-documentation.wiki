@@ -1,5 +1,7 @@
 # One CubeSat
-4 x 114mm rails  
+2 x Anodized 6061 Aluminum 90 deg angle, 1/8", 1" x 1", 1ft (6941T12)
+* https://www.mcmaster.com/aluminum-angles
+
 2 x Deployment Switches  
 1 x rail switch  
 2 x Separation Springs (Cal Poly)  
