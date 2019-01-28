@@ -1,5 +1,5 @@
 # One CubeSat
-2 x Anodized 6061 Aluminum 90 deg angle, 1/8", 1" x 1", 1ft (6941T12)
+2 x 6061 Aluminum 90 deg angle, 1/16", 1" x 1", 1ft (8982K39)
 * https://www.mcmaster.com/aluminum-angles
 
 2 x Deployment Switches  
@@ -10,9 +10,6 @@
 
 2 x Separation Springs (84985A12)  
 * https://www.mcmaster.com/spring-loaded-pins   
-
-1 x RBF Pin  
-* https://www.pumpkinspace.com
 
 2 x 6061 Aluminum, 7/8", 8"x8" (9246K576)  
 * https://www.mcmaster.com/catalog/125/3803
