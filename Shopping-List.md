@@ -1,6 +1,9 @@
 # One CubeSat
 2 x 6061 Aluminum 90 deg angle, 1/16", 1" x 1", 1ft (8982K39)
-* https://www.mcmaster.com/aluminum-angles
+* https://www.mcmaster.com/aluminum-angles  
+
+1 x 6061 Aluminum Bar, 3/8" x 3/8", 1ft long (9008K78)
+* https://www.mcmaster.com/standard-aluminum-sheets  
 
 2 x Deployment Switches  
 * https://www.pololu.com/product/1402
