@@ -1,15 +1,14 @@
 # Schedule:
 * Week 2: Collaboration with other teams to check compatibility
 * Week 3: Draw up CAD model
-* Weeks 4-6: Machine each part
-* Weeks 7-9: Testing, problem solving, and final touches
+* Week 4: Finish CAD model and order parts
+* Weeks 5-8: Machining and Anodizing
+* Week 9: Integration and Testing
 * Week 10: Presentation and final product
 
 # Major Risks and Blocking Items:
-* Waiting for the requirements and specifications of other groups before finalizing and machining our structure
-* Waiting for the specific sheet metal and raw stock to arrive
-* Sending in the milled metal to be anodized (If not previously anodized)
-* Getting anodized brackets to work with our design, if we don't use anodized rods
+* Anodizing may take two weeks as we must hard anodize our metal pieces
+* While the necessary machining seems straight forward in theory, it may be more complex and may require the help of the PRL TAs to operate the CNC mill for us. 
 
 # Resources:
 * Product Realization Lab for machining
