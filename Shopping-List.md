@@ -2,7 +2,7 @@
 2 x 6061 Aluminum 90 deg angle, 1/16", 1" x 1", 1ft (8982K39)
 * https://www.mcmaster.com/aluminum-angles  
 
-1 x 6061 Aluminum Bar, 3/8" x 3/8", 1ft long (9008K78)
+1 x 6061 Aluminum Bar, 10mm x 10mm, 1ft long (9146T64)
 * https://www.mcmaster.com/standard-aluminum-sheets  
 
 2 x Deployment Switches  
@@ -14,7 +14,7 @@
 2 x Separation Springs (84985A12)  
 * https://www.mcmaster.com/spring-loaded-pins   
 
-2 x 6061 Aluminum, 7/8", 8"x8" (9246K576)  
+2 x 6061 Aluminum, 1/4", 8"x8" (9146K11)  
 * https://www.mcmaster.com/catalog/125/3803
 
 X x Metric Fasteners  
