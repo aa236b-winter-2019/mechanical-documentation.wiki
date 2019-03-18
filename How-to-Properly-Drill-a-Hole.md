@@ -1,1 +1,0 @@
-To properly drill a hole, you will need bot a center drill bit, and a regular drill bit
