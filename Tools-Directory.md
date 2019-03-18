@@ -6,3 +6,12 @@
 
 ### Tap
 ![](https://img.fasttechcdn.com/961/9617094/9617094-5.jpg)
+
+### Bottom Tap
+![](https://images-na.ssl-images-amazon.com/images/I/51%2B0PjhBmsL._SL1229_.jpg)
+
+### Spring Loaded Tap Guide
+![](https://images-na.ssl-images-amazon.com/images/I/319EaQA%2BqnL._SX342_.jpg)
+
+### Tap Wrench
+![](https://images-na.ssl-images-amazon.com/images/I/61xgE08TztL._SL1156_.jpg)
