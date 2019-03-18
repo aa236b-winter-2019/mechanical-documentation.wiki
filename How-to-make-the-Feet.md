@@ -18,10 +18,18 @@ Milling--In the milling process you will cut out the flanges that will align the
 Cutting-- In this process you will cut the foot to the desired height
 
 1. Go to the band saw and clamp the piece into the provided clamp.
-2. Set the piece to the required speed, as posted on the plaque on the left of the machine.
+2. Set the piece to the required speed, as posted on the plaque on the left of the machine (300 - 1000 for Aluminum).
 2. Carefully and slowly, cut the piece along the line that designates the height of the foot. 
 3. Ensure that the cut is orthogonal, as it will be the top of the foot. 
 
 Tapping
 
-1. Bareth do this
+1. Using your metric screw, figure out what the diameter and pitch are.
+2. Ask the TAs to use the metric taps (they are locked in a drawer), and find the one that matches the pitch and diameter of your screw
+3. Using the chart that goes along with the taps, find the drill bit that corresponds with the tap you have chosen out.
+4. Using a sharpie and the corner hole on the top or bottom plate, line up the feet/top and bottom plate and then mark the center using the sharpie.  
+5. Using the mill, drill a hole through the sharpie mark (4 x through hole, 4 x 75% through the foot)
+6. For the 4 through holes, use a regular tap, and for the 4 blind holes, use a bottom tap
+7. First put a spring loaded tap guide into the mill, next put the tap into a tap wrench, and lastly line up your top/bottom plate with your foot (you want to tap in the configuration that you will screw it together)
+7. Press the mill down until the spring is fully compressed and begin tapping
+8. spin the tap wrench 3/4 of a circle, and then back 1/4.  Repeat until fully tapped.
