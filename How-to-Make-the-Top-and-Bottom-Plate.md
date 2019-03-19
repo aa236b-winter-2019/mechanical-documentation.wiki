@@ -15,4 +15,4 @@ After you have been checked off for the machine, the following instructions may 
 Tapping
 
 1. Mark the corners where you want the holes to be.
-2. See the last section "How to Make the Feet", it is the same process/you should tap these at the same time.
+2. See the last section of "How to Make the Feet", it is the same process/you should tap these at the same time.
